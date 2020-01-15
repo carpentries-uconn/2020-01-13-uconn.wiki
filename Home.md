@@ -8,7 +8,7 @@ Great foundation of Bash was taught in beginning | Most complicated part was rus
 Explained specific symbols and syntax | I think more time should be dedicated to creating loop commands
 It was helpful to learn the basic commands.  The sticky note system is great | I would like more info on the cluster, beginning with account creation, etc.
 I learn new stuff, well organized | Sometimes is so fast and don't fully explain commands
-Covered lots of ??? foundations | Ran late
+Covered lots of (???) foundations | Ran late
 Quick pace | More explanation of difference between program, argument, etc
 Liked the Socrative check quizzes | Cluster explanation was confusing
 Well paced | Explaining `$` use in script ex. `$1`, `$2`.  How does that work
