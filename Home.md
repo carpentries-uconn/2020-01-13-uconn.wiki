@@ -60,7 +60,7 @@ more than one helper, very helpful | none
 ## Python Day 2
 
 Green | Red
-- | -
+-|-
 Well prepared | it goes so fast
 etherpad w/code was helpful |hard to keep up
 plots and dataframes | weak-typing variables, missing error catching
