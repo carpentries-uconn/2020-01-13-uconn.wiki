@@ -30,9 +30,58 @@ Very applicable to research | Fast; hard to keep up at points
 The assistants helped me come out (sic) the question (thumbs up drawing) | Some command (sic) is hard to keep in mind
 I like the classroom; enough seats; big projector; people can see! | (N/A)
 
-## Python day 1
+## Python Day 1
+Green | Red
+- | -
+Afternoon was great | want to see history
+organized, well prepared | too many topics, need more practice
+plenty of time for problems | if finished early, needed additional work
+too slow | good practice problems
+pivot table very illustrative | set up problems caused loss of time
+good examples, can try to solve problems by ourselves | none
+dataframe/structure explanation | would like to see SQL connection
+great foundation for python | formulas entered too quickly
+python good to learn from start | a little too fast
+all the materials are available | too fast
+excellent examples | too long -- exhausting
+awesome highlighting of differences/similarities with R | needed more time on plots
+jupyter was useful | wanted scripts on shared do so we can refer back to them
+range of topics was good | too fast, needed more breaks
+great materials and explanations | screen font too small
+very good class | none
+like comparisons with R | wanted more interaction
+interesting part | sometimes got lost
+fun tasks and presenter | a bit slow
+so far so good | none
+more than one helper, very helpful | none
 
-## Python day 2
+
+## Python Day 2
+
+Green | Red
+- | -
+Well prepared | it goes so fast
+etherpad w/code was helpful |hard to keep up
+plots and dataframes | weak-typing variables, missing error catching
+| would like to learn how to save functions for future use, more indexing examples
+fun examples | too slow
+feeling much better about plots now | scrolling too fast and got behind, but etherpad helped
+use of etherpad | less explanation about the code
+interactive, good review | missed purpose of a lot of commands we used
+learned more than yesterday | needed more background
+tasks | speed (got better)
+very useful skills, meaningful class | too fast
+easy to ask for help | too fast at end of morning session
+etherpad was helpful | 
+really clear intro to loops | would like to do some statistics in python
+covering loops very helpful | would prefer more frequent stops to check for understanding
+enjoy professors teaching, explains background and other related things | 
+jupyter | too fast
+
+
+
+
+
 
 ## Git
 
