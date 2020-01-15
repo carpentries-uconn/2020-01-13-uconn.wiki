@@ -2,6 +2,34 @@
 
 ## Shell
 
+Green | Red
+-|-
+Great foundation of Bash was taught in beginning | Most complicated part was rushed at end.  Kind of confusing
+Explained specific symbols and syntax | I think more time should be dedicated to creating loop commands
+It was helpful to learn the basic commands.  The sticky note system is great | I would like more info on the cluster, beginning with account creation, etc.
+I learn new stuff, well organized | Sometimes is so fast and don't fully explain commands
+Covered lots of ??? foundations | Ran late
+Quick pace | More explanation of difference between program, argument, etc
+Liked the Socrative check quizzes | Cluster explanation was confusing
+Well paced | Explaining `$` use in script ex. `$1`, `$2`.  How does that work
+Loved introductory level.  Needed no prior knowledge to follow | Cluster is great, but how to do it?
+Start(ed) from the basics.  Step by step beginner friendly | Tutors available; that's really good; free to ask, while not affecting others
+I loved how helpful the instructors were in explaining the basics of working in the terminal | I was pretty confused by the second part with scripts!
+Lots of topics covered! | More on the cluster would be great.  Some syntax was left unexplained
+Good intro to Unix code.  Feel like I have a better understanding | More time working on scripts.  This went over my head
+Helpers are really helpful | History commands showing aside should be helpful
+You started from basic (sic) so new learner can learn | Nothing
+Enough help was provided; Socrative quiz was interactive | Moved quickly at some points
+Hands on practice | None
+Very careful teach (sic) | A little bit fast for me
+I learned a lot from the workshop, and the teacher is very careful and kindful (sic) | Too quick
+Step-by-step tutorial | Questions were tricky
+The sticky-note system is a great idea | Some of the Socrative questions could have been more straightforward, or could have dealt with existing data to facilitate trying out the scripts ourselves
+Clear + concise instructions | Sometimes directions were a bit fast
+Very applicable to research | Fast; hard to keep up at points
+The assistants helped me come out (sic) the question (thumbs up drawing) | Some command (sic) is hard to keep in mind
+I like the classroom; enough seats; big projector; people can see! | (N/A)
+
 ## Python day 1
 
 ## Python day 2
@@ -10,13 +38,13 @@
 
 Green | Red
 -|-
-A+ | N/A
+A+ | (N/A)
 Good use of time | None
 Totally unknown to me, but useful stuff.  Right speed | Limited information about using GitHub
 Git was great.  It cover (sic) from basic & good poetic (sic) as well | Little bit introduction could have been helful
 I liked being able to look back at Pariksheet's commands in `tmate`.  It was so useful & prevented me from falling behind.  Great idea! | There was a lot of information presented today - felt a bit overwhelming.
 Git is clearly very useful and I plan to use it immediately.  It really helped to use `tmate`! | Nothing!
-I greatly enjoy the 2-day workshop environment | N/A
+I greatly enjoy the 2-day workshop environment | (N/A)
 The worksheet is an awesome idea! | Having practice with creating own repo globally + pushing / pulling would have been helpful!
 Good exercises | Want to learn more about data manipulation
 `tmate` was awesome! | Not enough time with git
