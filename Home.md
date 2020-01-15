@@ -33,7 +33,7 @@ I like the classroom; enough seats; big projector; people can see! | (N/A)
 ## Python Day 1
 
 Green | Red
-- | -
+-|-
 Afternoon was great | want to see history
 organized, well prepared | too many topics, need more practice
 plenty of time for problems | if finished early, needed additional work
